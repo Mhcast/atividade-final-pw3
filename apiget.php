@@ -25,6 +25,7 @@ $resultado = [
             "titulo"=> "Mostra de TCC",
             "data"=> "2026-06-22",
             "local"=> "Auditório"
+            
         ]
       ]
    ]
